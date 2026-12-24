@@ -1,5 +1,5 @@
-this is some
+#this is some
 <br> 
-basic i started learning
+#basic i started learning
 <br>
-about the git and git hub
+#about the git and git hub
